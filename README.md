@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Meeting Assistant
 
 ## Overview
@@ -77,4 +78,3 @@ streamlit run app.py
 * Meeting sentiment analysis
 * Advanced NLP-based action item extraction
 * Cloud deployment
-
