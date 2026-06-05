@@ -1,0 +1,9 @@
+streamlit
+openai-whisper
+torch
+openai
+pandas
+openpyxl
+reportlab
+textblob
+python-dotenv
